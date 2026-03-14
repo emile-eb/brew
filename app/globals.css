@@ -1,0 +1,89 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #faf6ef;
+  --color-surface: #ffffff;
+  --color-text: #1e1b16;
+  --color-muted: #6b6257;
+  --color-border: #e7ded2;
+  --color-brand: #2f6b57;
+  --color-gold: #c9a24e;
+  --color-teal: #2c7a7b;
+  --color-espresso: #2a1d16;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  @apply bg-bg text-text font-sans;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif text-text;
+  letter-spacing: -0.01em;
+}
+
+a {
+  @apply text-teal transition-colors;
+}
+
+a:hover {
+  color: #245f60;
+}
+
+::selection {
+  background: rgba(201, 162, 78, 0.3);
+}
+
+.section-pad {
+  @apply py-16 md:py-24;
+}
+
+.container {
+  @apply mx-auto w-full max-w-[1180px] px-5 sm:px-8;
+}
+
+.image-frame {
+  @apply overflow-hidden rounded-2xl;
+}
+
+.image-frame img {
+  @apply transition-transform duration-500 ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .image-frame:hover img {
+    transform: scale(1.03);
+  }
+}
+
+.frame-border {
+  @apply border border-border bg-surface;
+}
+
+.rule {
+  height: 1px;
+  background: var(--color-border);
+}
+
+.menu-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.menu-dots {
+  flex: 1;
+  border-bottom: 1px dotted var(--color-border);
+  transform: translateY(-4px);
+}
